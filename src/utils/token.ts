@@ -1,1 +1,5 @@
-export const generateToken = () => Math.floor(10000 + Math.random() * 900000).toString();
+import crypto from "crypto"; 
+
+export const createToken = () => {
+    return crypto.randomUUID(); 
+}

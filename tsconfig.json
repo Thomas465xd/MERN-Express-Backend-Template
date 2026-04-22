@@ -2,7 +2,8 @@
     "compilerOptions": {
         "outDir": "./dist",
         "rootDir": "./src",
-        "lib": ["esnext"],
+        "lib": ["esnext", "DOM"],
+        "types": ["jest", "node"],
         "target": "ESNext",
         "moduleResolution": "NodeNext",
         "module": "NodeNext",
@@ -11,5 +12,6 @@
         "esModuleInterop": true,
         "declaration": true
     },
-    "include": ["src/**/*.ts"]
+    "include": ["src/**/*.ts"],
+    "exclude": ["dist", "client", "node_modules"]
 }
