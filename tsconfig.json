@@ -2,7 +2,8 @@
     "compilerOptions": {
         "outDir": "./dist",
         "rootDir": "./src",
-        "lib": ["esnext"],
+        "lib": ["esnext", "DOM"],
+        "types": ["node", "jest"],
         "target": "ESNext",
         "moduleResolution": "NodeNext",
         "module": "NodeNext",
